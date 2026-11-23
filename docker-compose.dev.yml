@@ -11,4 +11,14 @@ services:
    environment:
       - DEV_MODE=true
       - WORKSPACE=/home/argmining_ibis/workspace
+   secrets:
+      - llm_api
+      - hf_token
+
+secrets:
+   llm_api:
+      file: .secrets/LLM_API_KEY.txt
+   hf_token:
+      file: .secrets/HUGGINGFACE_TOKEN.txt
+
 
